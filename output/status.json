@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24 02:39:27",
+  "updated": "2026-12-24 08:41:49",
   "ok": 9,
   "total": 10,
   "entries": 76,
@@ -32,7 +32,7 @@
       "cached": false,
       "kind": "单仓",
       "url": "https://d.kstore.dev/download/9280/wex.json",
-      "sites": 98,
+      "sites": 99,
       "error": ""
     },
     {
